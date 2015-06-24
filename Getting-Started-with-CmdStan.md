@@ -14,13 +14,6 @@ These are the instructions for getting started with CmdStan. Stan is a submodule
     make stan-update
     ```
 
-### Developers: Update Stan submodule
-
-From the cmdstan home directory:
-```{bash}
-make stan-update
-```
-
 ### Developers: Use a different Stan branch
 
 If the branch is `feature/foo-bar`, from the cmdstan home directory:
