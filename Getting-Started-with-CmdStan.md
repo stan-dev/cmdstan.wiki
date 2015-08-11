@@ -53,7 +53,9 @@ Simply run `make stan-update` from the cmdstan home directory.
 
 ### On the file structure
 
-It may be helpful at times to run manual git commands in the repos. Stan is a submodule within CmdStan and is located in the `stan/` folder. The math library is a submodule within Stan and is located in the `stan/lib/stan_math` directory. To keep everything up-to-date manually, run `git pull` within the home directory of each repo (cmdstan, stan, and math). Similarly, to change branches for one of these repos, simply `git checkout` that branch within the home directory of that repo.
+It may be helpful at times to run manual git commands in the repos. Stan is a submodule within CmdStan and is located in the `stan/` folder. The math library is a submodule within Stan and is located in the `stan/lib/stan_math` directory.
+
+To keep everything up-to-date manually, run `git pull` within the home directory of each repo (cmdstan, stan, and math). Similarly, to change branches for one of these repos, simply `git checkout` that branch within the home directory of that repo.
 
 ### More information
 Comprehensive documentation is available on the [homepage](http://mc-stan.org/interfaces/cmdstan.html).
