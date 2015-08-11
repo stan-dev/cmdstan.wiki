@@ -1,29 +1,27 @@
-These are the instructions for getting started with CmdStan. Stan is a submodule within CmdStan and is located in the `stan/` folder.
-
-### Set up CmdStan
+## Set up CmdStan
 
 1. Clone CmdStan.
     
     ```{bash}
     git clone https://github.com/stan-dev/cmdstan.git
     ```
-2. Initialize and Update Stan (within CmdStan).
+2. Initialize and update Stan (within CmdStan).
     
     From the cmdstan home directory
     ```{bash}
     make stan-update
     ```
 
-### Developers: Use a different Stan branch
+## Using a different Stan branch
 
 If the branch is `feature/foo-bar`, from the cmdstan home directory:
 ```{bash}
 make stan-update/feature/foo-bar
 ```
 
-### Build a Stan Model
+## Build a Stan Model
 
-The make target `help` will display options. This is the same as the old Stan.
+The make target `help` will display options.
 
 1. Build all tools (optional)
     `make build`
@@ -32,3 +30,11 @@ The make target `help` will display options. This is the same as the old Stan.
     linux / mac: `make foo/bar`
     
     windows: `make foo/bar.exe`
+
+## Keeping CmdStan up-to-date
+
+Simply run `make stan-update` from the cmdstan home directory.
+
+## On the file structure
+
+It may be helpful at times to run manual git commands in the repos. Stan is a submodule within CmdStan and is located in the `stan/` folder. The math library is a submodule within Stan and is located in the `stan/lib/stan_math` directory. To keep everything up-to-date manually, run `git pull` within the home directory of each repo (cmdstan, stan, and math). Similarly, to change branches for one of these repos, simply `git checkout` that branch within the home directory of that repo.
