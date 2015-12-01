@@ -33,9 +33,9 @@ Run the default sampling algorithm using the data specified in `bernoulli.data.R
 ```{bash}
 examples/bernoulli/bernoulli sample data file=examples/bernoulli/bernoulli.data.R
 ```
-Use the `print` script to summarize the information and print to standard output:
+Use the `stansummary` script to summarize the information and print to standard output:
 ```{bash}
-bin/print output.csv
+bin/stansummary output.csv
 ```
 
 ## Other tips
