@@ -3,13 +3,7 @@
 1. Clone CmdStan.
     
     ```{bash}
-    git clone https://github.com/stan-dev/cmdstan.git
-    ```
-2. Initialize and update Stan (within CmdStan).
-    
-    From the cmdstan home directory:
-    ```{bash}
-    make stan-update
+    git clone https://github.com/stan-dev/cmdstan.git --recursive
     ```
 
 ## Build a Stan Model
