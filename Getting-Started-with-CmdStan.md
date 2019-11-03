@@ -1,10 +1,25 @@
-## Set up CmdStan
+## Installation
 
-1. Clone CmdStan.
+### Installing CmdStan from Python
+
+Python 3 users can install CmdStan using the `install_cmdstan` script
+included with [CmdStanPy](https://cmdstanpy.readthedocs.io/en/latest/getting_started.html)
+
+
+### Installing from GitHub releases page
+
+The [CmdStan releases page](https://github.com/stan-dev/cmdstan/releases) includes a link to a `tar.gz` file which contains CmdStan and all submodules.  Download and unpack the latest release.
+
+### Installing from GitHub repo
+
+1. Clone CmdStan
     
     ```{bash}
     git clone https://github.com/stan-dev/cmdstan.git --recursive
     ```
+
+2. run `make` target `stan-update` which recursively installs the `stan` and `stan-math` submodules and the `stanc` compiler.
+
 
 ## Build a Stan Model
 
@@ -52,4 +67,4 @@ It may be helpful at times to run manual git commands in the repos. Stan is a su
 To keep everything up-to-date manually, run `git pull` within the home directory of each repo (cmdstan, stan, and math). Similarly, to change branches for one of these repos, simply `git checkout` that branch within the home directory of that repo.
 
 ### More information
-Comprehensive documentation is available on the [homepage](http://mc-stan.org/interfaces/cmdstan.html).
+Comprehensive documentation is available from the CmdStan Interface User's Guide, distributed with each [release](https://github.com/stan-dev/cmdstan/releases).
