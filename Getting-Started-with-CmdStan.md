@@ -1,5 +1,13 @@
 ## Installation
 
+### Prerequisites
+
+CmdStan requires:
+
+- A C++11 compiler
+- The Gnu `make` utility for *nix, `mingw_64` for Windows
+
+
 ### Installing CmdStan from Python
 
 Python 3 users can install CmdStan using the `install_cmdstan` script
@@ -20,6 +28,9 @@ The [CmdStan releases page](https://github.com/stan-dev/cmdstan/releases) includ
 
 2. run `make` target `stan-update` which recursively installs the `stan` and `stan-math` submodules and the `stanc` compiler.
 
+    ```{bash}
+    make stan-update
+    ```
 
 ## Build a Stan Model
 
