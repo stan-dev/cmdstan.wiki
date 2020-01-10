@@ -77,6 +77,10 @@ It may be helpful at times to run manual git commands in the repos. Stan is a su
 
 To keep everything up-to-date manually, run `git pull` within the home directory of each repo (cmdstan, stan, and math). Similarly, to change branches for one of these repos, simply `git checkout` that branch within the home directory of that repo.
 
+### Using parallel computing with threading
+
+See [Threading support at stan-dev/math](https://github.com/stan-dev/math/wiki/Threading-Support)
+
 ### Using parallel computing with MPI
 
 See [MPI Parallelism at stan-dev/math](https://github.com/stan-dev/math/wiki/MPI-Parallelism)
