@@ -10,7 +10,7 @@ In release 2.22 stanc3 is the default compiler, however stanc2 is still availabl
 It will be removed in the future, but for now is it included primarily for the purpose of
 troubleshooting the stanc3 compiler.
 
-## Compiler errors
+## Troubleshooting recipes
 
 ### Program which compiled in 2.21 or earlier no longer compiles
 
