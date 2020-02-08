@@ -12,7 +12,12 @@ troubleshooting the stanc3 compiler.
 
 ## Language changes
 
-- names `offset` and `multiplier` are now reserved keywords.
+- additional reserved keywords:
+    + `target`
+    + `lower`
+    + `upper`
+    + `offset`
+    + `multiplier`
 
 ## Troubleshooting recipes
 
