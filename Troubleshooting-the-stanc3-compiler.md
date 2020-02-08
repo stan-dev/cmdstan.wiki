@@ -2,13 +2,17 @@ In CmdStan, the program `bin/stanc` is the Stan-to-C++ compiler.
 As of release 2.22, this compiler is  written in OCaml and is distributed as a pre-built binary
 and is referred to as "stanc3", to distinguish it from the previous compiler, now
 referred to as "stanc2".
-The stanc3 compiler is intended to be fully backwards compatible with the existing Stan language and should accept all models that compile under the stanc2 compiler.
+The stanc3 compiler is intended to be fully backwards compatible with the existing Stan language and _should_ accept all models that compile under the stanc2 compiler; any differences should be documented here, in the Stan documentation, and brought to the attention of the developers via the Stan Forums or by filing an issue on GitHub.
 
 The stanc3 compiler has its own repository https://github.com/stan-dev/stanc3.
 The stanc2 compiler is part of the core Stan C++ library.
 In release 2.22 stanc3 is the default compiler, however stanc2 is still available.
 It will be removed in the future, but for now is it included primarily for the purpose of
 troubleshooting the stanc3 compiler.
+
+## Language changes
+
+- names `offset` and `multiplier` are now reserved keywords.
 
 ## Troubleshooting recipes
 
