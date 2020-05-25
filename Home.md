@@ -1,6 +1,7 @@
-# Where do I create a new issue?
+## CmdStan Wiki
 
-If you have a problem with CmdStan, please open an issue in this repository.
+### Getting Started
 
-Development of Stan occurs in multiple repositories. See: https://github.com/stan-dev/stan/wiki/Where-do-I-create-a-new-issue
+
+
 
