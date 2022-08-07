@@ -1,5 +1,3 @@
-CmdStan makefile variables
-
 ### TBB backend
 
 STAN_THREADS - Enable threading using Intel TBB by setting to `true`.
