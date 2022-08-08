@@ -7,7 +7,7 @@ CmdStan requires:
 - A C++11 compiler
 - The Gnu `make` utility for *nix, `mingw_64` for Windows
 
-See the [Stan wiki page](https://github.com/stan-dev/stan/wiki/Supported-C---Compilers-and-Language-Features) for a list of supported compilers.
+See the [Stan wiki page](https://github.com/stan-dev/stan/wiki/Supported-C---Compilers-and-Language-Features) for a list of supported compilers. Note that for running CmdStan on Windows we recommend the toolchain that is bundled with Rtools40. 
 
 ### Installing CmdStan from Python
 
